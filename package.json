@@ -1,8 +1,9 @@
 {
-  "name": "student-manager-backup",
+  "name": "student-manager-json-server",
   "version": "1.0.0",
   "main": "js.js",
   "scripts": {
+    "start": "json-server --watch db.json --host 0.0.0.0 --port $PORT",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

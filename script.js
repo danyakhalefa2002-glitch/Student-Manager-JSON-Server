@@ -1,5 +1,5 @@
 // رابط الخادم الذي يحتوي على بيانات الطلاب
-const apiURL = "http://localhost:3000/students";
+const apiURL = "https://student-manager-json-server.onrender.com/students";
 
 // الوصول إلى المكان الذي سنعرض فيه الطلاب داخل HTML
 const studentsList = document.getElementById("studentsList");

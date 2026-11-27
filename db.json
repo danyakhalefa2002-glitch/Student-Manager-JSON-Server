@@ -1,0 +1,67 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Ali",
+      "age": 22,
+      "major": "Computer Science",
+      "grade": 80
+    },
+    {
+      "name": "Hatice",
+      "age": "20",
+      "major": "Computer Science",
+      "id": "4mQ17kj",
+      "grade": 33
+    },
+    {
+      "name": "Melek",
+      "age": "24",
+      "major": "teacher",
+      "id": "wu8e2RW",
+      "grade": 52
+    },
+    {
+      "name": "Meryem",
+      "age": "21",
+      "major": "Computer Engineering",
+      "id": "D_sopNW",
+      "grade": 50
+    },
+    {
+      "name": "Betul",
+      "age": "23",
+      "major": "Business Management",
+      "id": "dFxeLFI",
+      "grade": 90
+    },
+    {
+      "name": "Esma",
+      "age": "21",
+      "major": "Dentistry",
+      "id": "rU8Isf0",
+      "grade": 45
+    },
+    {
+      "name": "Mahmut",
+      "age": "24",
+      "major": "Business Management",
+      "grade": 30,
+      "id": "VpPu8hc"
+    },
+    {
+      "name": "Zeynep",
+      "age": "19",
+      "major": "Architectural Engineering",
+      "grade": 75,
+      "id": "UkxMoPh"
+    },
+    {
+      "name": "Yasin",
+      "age": "22",
+      "major": "Business Management",
+      "grade": 85,
+      "id": "I3A9ii0"
+    }
+  ]
+}
